@@ -1,0 +1,2 @@
+Invoke-WebRequest -Uri https://github.com/tlaplus/tlaplus/releases/download/v1.7.4/tla2tools.jar -OutFile tla2tools.jar
+java -cp tla2tools.jar tlc2.TLC -config AtomicsWorkers.cfg AtomicsWorkers.tla

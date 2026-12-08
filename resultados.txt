@@ -1,0 +1,3 @@
+O TLC encontrou uma falha na exclusão mútua. A thread principal altera view[0] para 1 antes de os workers executarem Atomics.wait. Assim, w1 e w2 não ficam bloqueados e entram ao mesmo tempo no laço de escrita de view[1].
+
+Resultado: dois workers conseguem acessar a região crítica simultaneamente, violando o invariante ExclusaoMutua.
